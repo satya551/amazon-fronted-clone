@@ -1,0 +1,1 @@
+this project  is initial point of my journey to learn full-stack, i made fronted clone of amazon.com not perfect but as much as i can. I used HTML ans CSS only but i made this totly by own , not see kind of youtube tutorials 
